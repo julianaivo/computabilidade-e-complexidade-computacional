@@ -1,0 +1,3000 @@
+20240001
+Alice Lopes Souza
+7.0 9.9 7.8
+20240002
+Larissa Ferreira Rodrigues
+0.3 2.3 6.3
+20240003
+Letícia Ferreira Vieira
+1.2 5.4 2.6
+20240004
+Heitor Oliveira Pereira
+2.8 4.5 9.4
+20240005
+Arthur Martins Ferreira
+3.1 2.2 1.7
+20240006
+Matheus Almeida Barbosa
+5.4 2.5 9.8
+20240007
+Beatriz Pereira Lopes
+0.9 2.1 7.3
+20240008
+Isabela Oliveira Gomes
+2.5 5.5 8.6
+20240009
+Vinícius Vieira Martins
+5.6 9.3 1.7
+20240010
+Davi Martins Rodrigues
+8.1 3.8 1.8
+20240011
+Ana Rodrigues Rodrigues
+4.2 1.2 4.2
+20240012
+Vinícius Oliveira Ferreira
+5.1 1.5 5.5
+20240013
+Larissa Alves Fernandes
+4.1 2.4 3.7
+20240014
+Sophia Barbosa Barbosa
+8.7 0.0 7.2
+20240015
+Bernardo Lopes Martins
+7.7 4.3 9.0
+20240016
+Mariana Oliveira Martins
+1.1 3.7 2.1
+20240017
+Alice Souza Alves
+3.7 6.7 8.3
+20240018
+Sophia Barbosa Silva
+6.8 4.3 8.1
+20240019
+Pedro Ribeiro Gomes
+2.9 8.6 9.2
+20240020
+Ana Pereira Oliveira
+8.4 4.1 8.7
+20240021
+Matheus Costa Silva
+8.7 3.2 8.8
+20240022
+Enzo Carvalho Martins
+9.8 6.7 0.7
+20240023
+Laura Almeida Ferreira
+8.1 7.6 7.8
+20240024
+Beatriz Ferreira Soares
+3.0 3.3 8.4
+20240025
+Davi Fernandes Lima
+4.2 2.2 9.2
+20240026
+Arthur Alves Pereira
+7.3 8.5 1.5
+20240027
+Heitor Ribeiro Rodrigues
+0.8 3.5 5.3
+20240028
+Davi Almeida Pereira
+7.3 7.4 6.2
+20240029
+Vitor Gomes Ribeiro
+1.4 9.5 0.6
+20240030
+Beatriz Ferreira Oliveira
+7.7 5.7 0.2
+20240031
+Gabriel Soares Almeida
+0.6 9.6 3.6
+20240032
+Helena Almeida Lopes
+3.4 9.9 4.1
+20240033
+Helena Silva Fernandes
+9.3 5.6 9.3
+20240034
+Letícia Ribeiro Martins
+9.9 9.8 8.4
+20240035
+Amanda Ferreira Carvalho
+5.6 2.1 3.2
+20240036
+Vinícius Martins Lima
+5.1 9.6 1.5
+20240037
+Pedro Alves Rodrigues
+9.6 7.1 2.4
+20240038
+Laura Gomes Santos
+1.8 0.5 6.3
+20240039
+Isabela Rodrigues Santos
+9.7 0.3 6.5
+20240040
+Vitor Pereira Ribeiro
+5.0 2.8 6.2
+20240041
+Camila Carvalho Gomes
+5.6 0.3 3.7
+20240042
+Helena Santos Martins
+7.8 6.8 7.4
+20240043
+Felipe Vieira Fernandes
+2.3 7.3 3.2
+20240044
+Rafael Ferreira Costa
+8.1 9.0 5.5
+20240045
+Larissa Silva Gomes
+5.0 3.4 3.9
+20240046
+Heitor Barbosa Soares
+2.1 7.5 5.6
+20240047
+Felipe Alves Rodrigues
+4.3 7.2 2.9
+20240048
+Arthur Pereira Rodrigues
+9.4 2.9 3.8
+20240049
+Bernardo Silva Souza
+2.7 2.8 6.9
+20240050
+Isabela Gomes Alves
+4.6 8.0 3.3
+20240051
+Enzo Silva Santos
+2.8 6.6 0.9
+20240052
+Alice Pereira Carvalho
+0.5 9.3 7.0
+20240053
+Enzo Alves Pereira
+10.0 9.6 5.9
+20240054
+Ana Pereira Santos
+4.0 5.7 6.5
+20240055
+Helena Lima Martins
+7.1 9.7 8.5
+20240056
+Lucas Silva Pereira
+2.3 1.6 3.9
+20240057
+Amanda Vieira Martins
+8.9 1.1 7.7
+20240058
+Lucas Alves Carvalho
+4.7 8.1 8.3
+20240059
+Gabriel Lopes Costa
+6.2 7.6 4.1
+20240060
+Laura Soares Soares
+2.5 4.3 2.3
+20240061
+Pedro Almeida Alves
+8.7 9.5 0.3
+20240062
+Alice Martins Alves
+1.2 5.6 7.6
+20240063
+Isabela Souza Barbosa
+1.2 0.9 4.2
+20240064
+Alice Silva Lima
+5.3 1.3 0.5
+20240065
+Enzo Ferreira Oliveira
+9.6 6.5 9.4
+20240066
+Ana Martins Martins
+1.8 1.0 6.8
+20240067
+Matheus Lima Carvalho
+4.5 6.8 1.0
+20240068
+Isabela Vieira Almeida
+2.4 3.1 0.3
+20240069
+Camila Lopes Silva
+2.8 2.8 0.3
+20240070
+Matheus Rodrigues Pereira
+7.1 3.0 8.1
+20240071
+Lucas Fernandes Soares
+2.8 9.2 5.7
+20240072
+Bernardo Rodrigues Lima
+5.5 9.7 8.1
+20240073
+Julia Souza Souza
+4.7 7.1 6.6
+20240074
+Amanda Souza Rodrigues
+0.8 6.9 2.1
+20240075
+Sophia Lima Almeida
+9.0 1.4 1.7
+20240076
+Gustavo Vieira Alves
+3.8 2.8 5.4
+20240077
+Lucas Barbosa Lima
+1.0 4.1 3.2
+20240078
+Enzo Pereira Carvalho
+2.1 3.9 0.2
+20240079
+Alice Ferreira Rodrigues
+4.9 10.0 5.4
+20240080
+Bernardo Fernandes Lopes
+3.1 8.1 0.9
+20240081
+Lucas Fernandes Almeida
+9.7 2.4 0.1
+20240082
+Lucas Pereira Costa
+5.3 0.3 5.2
+20240083
+Heitor Vieira Santos
+8.9 4.7 6.8
+20240084
+Felipe Barbosa Rodrigues
+5.1 8.9 5.6
+20240085
+Davi Fernandes Ribeiro
+0.7 5.6 9.5
+20240086
+Bernardo Alves Fernandes
+7.0 9.3 1.0
+20240087
+Davi Silva Martins
+8.1 5.8 1.4
+20240088
+Guilherme Vieira Carvalho
+4.1 4.1 6.6
+20240089
+Laura Gomes Barbosa
+9.5 5.7 2.0
+20240090
+Matheus Lima Pereira
+4.2 1.9 6.1
+20240091
+Laura Carvalho Gomes
+6.7 0.8 4.1
+20240092
+Davi Almeida Ferreira
+5.9 4.4 3.2
+20240093
+Vinícius Gomes Costa
+7.3 9.0 5.2
+20240094
+Bernardo Martins Vieira
+4.0 8.4 6.7
+20240095
+Gustavo Gomes Fernandes
+2.6 3.0 0.6
+20240096
+Gustavo Fernandes Barbosa
+6.4 4.6 3.2
+20240097
+Enzo Souza Pereira
+6.1 4.5 1.1
+20240098
+Rafael Pereira Martins
+9.2 5.8 6.8
+20240099
+Felipe Silva Martins
+3.3 1.5 3.1
+20240100
+Lucas Martins Barbosa
+3.1 7.7 1.1
+20240101
+Bernardo Oliveira Pereira
+7.3 0.5 6.6
+20240102
+Maria Vieira Lima
+5.2 2.8 0.4
+20240103
+Maria Lopes Almeida
+7.3 6.1 7.1
+20240104
+Helena Ferreira Souza
+3.7 3.0 3.9
+20240105
+Enzo Silva Carvalho
+0.0 5.4 1.9
+20240106
+Laura Martins Gomes
+5.3 6.5 2.6
+20240107
+Valentina Vieira Barbosa
+5.3 3.1 9.6
+20240108
+Valentina Ferreira Martins
+9.0 6.6 2.3
+20240109
+Davi Oliveira Rodrigues
+0.8 1.1 1.3
+20240110
+Letícia Ribeiro Ferreira
+3.3 4.4 1.5
+20240111
+Beatriz Souza Lima
+4.2 9.8 0.6
+20240112
+Helena Rodrigues Vieira
+6.7 6.5 5.9
+20240113
+Felipe Souza Souza
+7.2 9.0 0.8
+20240114
+Arthur Almeida Lima
+1.7 3.8 3.4
+20240115
+Mariana Rodrigues Almeida
+4.1 6.2 9.2
+20240116
+Lucas Gomes Lima
+1.4 4.7 2.4
+20240117
+Vitor Vieira Fernandes
+3.0 6.3 5.4
+20240118
+Enzo Fernandes Santos
+3.8 5.8 2.2
+20240119
+Felipe Santos Alves
+0.1 1.6 2.1
+20240120
+Isabela Lopes Rodrigues
+3.7 6.9 7.1
+20240121
+Bernardo Rodrigues Oliveira
+6.7 2.4 6.9
+20240122
+Julia Lima Silva
+3.8 1.1 9.6
+20240123
+Mariana Ferreira Oliveira
+3.9 7.9 3.1
+20240124
+Pedro Gomes Costa
+5.4 0.8 0.8
+20240125
+Beatriz Rodrigues Gomes
+5.5 8.6 5.0
+20240126
+Matheus Fernandes Lopes
+8.7 5.8 4.5
+20240127
+Heitor Vieira Ribeiro
+8.9 7.8 2.5
+20240128
+Heitor Lima Rodrigues
+1.8 0.3 0.1
+20240129
+Mariana Costa Gomes
+6.0 1.1 6.1
+20240130
+Valentina Almeida Gomes
+8.4 3.3 7.0
+20240131
+Davi Vieira Gomes
+2.2 4.9 0.8
+20240132
+Felipe Rodrigues Santos
+8.1 1.5 0.8
+20240133
+Enzo Ferreira Vieira
+0.9 9.3 0.5
+20240134
+Gustavo Fernandes Lima
+0.9 9.0 6.8
+20240135
+Lucas Gomes Lima
+5.1 7.9 0.2
+20240136
+Mariana Silva Ribeiro
+9.2 9.8 9.1
+20240137
+Helena Pereira Pereira
+3.5 3.6 7.9
+20240138
+Mariana Martins Vieira
+5.7 0.8 7.4
+20240139
+Guilherme Oliveira Rodrigues
+8.7 8.5 5.2
+20240140
+Larissa Santos Barbosa
+6.3 8.4 6.0
+20240141
+Rafael Barbosa Gomes
+4.8 8.0 7.9
+20240142
+Helena Ribeiro Costa
+3.5 6.9 7.1
+20240143
+Vinícius Gomes Ferreira
+8.2 9.9 2.8
+20240144
+Maria Gomes Santos
+7.3 3.5 0.0
+20240145
+Valentina Almeida Costa
+3.3 7.4 2.5
+20240146
+Davi Lima Gomes
+6.6 6.3 7.5
+20240147
+Bernardo Gomes Santos
+9.2 5.6 2.0
+20240148
+Larissa Rodrigues Lima
+2.1 4.1 5.3
+20240149
+Gustavo Silva Vieira
+2.7 2.7 8.0
+20240150
+Maria Vieira Souza
+9.4 7.8 1.4
+20240151
+Matheus Gomes Lima
+7.1 0.9 2.5
+20240152
+Camila Almeida Lima
+4.4 5.2 6.5
+20240153
+Alice Pereira Pereira
+3.6 2.4 6.9
+20240154
+Rafael Santos Vieira
+6.5 4.8 1.5
+20240155
+Pedro Santos Gomes
+7.7 4.0 7.6
+20240156
+Sophia Soares Silva
+9.2 8.8 0.1
+20240157
+Gustavo Rodrigues Pereira
+5.4 6.7 3.2
+20240158
+Heitor Pereira Santos
+4.2 4.4 4.5
+20240159
+Lucas Souza Lima
+7.7 6.9 3.6
+20240160
+Matheus Martins Pereira
+5.4 6.2 2.6
+20240161
+Gabriel Fernandes Rodrigues
+1.4 5.8 3.5
+20240162
+Alice Oliveira Vieira
+0.5 5.2 3.2
+20240163
+Amanda Santos Martins
+0.3 4.7 8.8
+20240164
+Guilherme Rodrigues Carvalho
+9.5 3.3 5.3
+20240165
+Vinícius Carvalho Almeida
+7.6 5.0 9.5
+20240166
+Julia Costa Barbosa
+8.6 5.0 9.6
+20240167
+Bernardo Almeida Fernandes
+6.0 5.8 7.1
+20240168
+Gustavo Lopes Soares
+7.4 9.8 0.4
+20240169
+Davi Costa Ribeiro
+2.5 8.0 2.5
+20240170
+Isabela Ferreira Santos
+2.6 9.1 4.9
+20240171
+Mariana Oliveira Ribeiro
+9.8 9.5 9.2
+20240172
+Mariana Alves Vieira
+7.2 2.4 5.4
+20240173
+Beatriz Fernandes Oliveira
+3.5 7.6 6.9
+20240174
+Alice Lima Barbosa
+2.0 4.8 2.4
+20240175
+Alice Rodrigues Soares
+0.1 1.0 0.3
+20240176
+Enzo Rodrigues Lima
+6.5 9.0 9.0
+20240177
+Rafael Carvalho Rodrigues
+4.1 5.4 3.1
+20240178
+Letícia Ribeiro Barbosa
+5.7 2.7 2.0
+20240179
+Davi Costa Rodrigues
+9.0 8.1 8.6
+20240180
+Isabela Pereira Martins
+7.9 3.3 4.8
+20240181
+Lucas Ferreira Soares
+7.5 1.5 9.8
+20240182
+Laura Ribeiro Silva
+6.4 3.6 2.8
+20240183
+Lucas Lima Ferreira
+4.2 0.9 1.7
+20240184
+Alice Rodrigues Souza
+2.3 8.5 3.5
+20240185
+Letícia Silva Souza
+5.5 5.8 1.4
+20240186
+Camila Vieira Vieira
+0.7 3.4 7.0
+20240187
+Rafael Almeida Silva
+3.0 2.0 6.3
+20240188
+Sophia Barbosa Fernandes
+1.2 0.7 8.2
+20240189
+Heitor Oliveira Fernandes
+9.5 7.9 2.9
+20240190
+Sophia Santos Carvalho
+5.1 7.0 6.3
+20240191
+Guilherme Rodrigues Ferreira
+5.5 7.4 6.7
+20240192
+Arthur Souza Soares
+3.9 2.0 3.3
+20240193
+Sophia Fernandes Soares
+4.1 4.2 7.3
+20240194
+Pedro Oliveira Lima
+5.8 1.5 5.7
+20240195
+Valentina Gomes Almeida
+5.0 4.1 4.2
+20240196
+Mariana Silva Carvalho
+3.0 4.0 4.5
+20240197
+Larissa Souza Barbosa
+1.4 4.0 3.6
+20240198
+Davi Soares Soares
+8.9 1.3 8.1
+20240199
+Mariana Barbosa Vieira
+7.7 7.9 3.8
+20240200
+Arthur Lopes Carvalho
+6.6 6.6 1.3
+20240201
+Beatriz Ferreira Ferreira
+4.3 7.3 8.4
+20240202
+Bernardo Fernandes Costa
+4.5 7.4 8.3
+20240203
+Felipe Soares Santos
+8.6 5.7 9.1
+20240204
+Enzo Oliveira Almeida
+6.5 9.4 6.3
+20240205
+Bernardo Martins Rodrigues
+2.0 5.1 5.8
+20240206
+Mariana Ribeiro Gomes
+1.6 2.4 9.3
+20240207
+Vitor Silva Costa
+9.7 3.9 1.4
+20240208
+Alice Almeida Oliveira
+1.9 4.9 7.2
+20240209
+Pedro Souza Gomes
+7.2 7.0 3.2
+20240210
+Arthur Souza Silva
+8.0 1.7 1.5
+20240211
+Guilherme Ribeiro Ribeiro
+1.0 9.0 9.3
+20240212
+Julia Fernandes Oliveira
+0.8 6.4 3.3
+20240213
+Pedro Rodrigues Oliveira
+3.0 6.6 8.9
+20240214
+Letícia Santos Soares
+2.8 3.5 7.5
+20240215
+Maria Alves Martins
+7.9 0.7 1.2
+20240216
+Arthur Silva Martins
+9.6 0.2 2.9
+20240217
+Gabriel Santos Oliveira
+0.9 1.0 4.4
+20240218
+Amanda Barbosa Oliveira
+2.5 4.6 4.6
+20240219
+Bernardo Ribeiro Souza
+5.2 8.2 7.7
+20240220
+Gustavo Rodrigues Rodrigues
+2.9 7.0 2.1
+20240221
+Bernardo Rodrigues Ferreira
+1.3 3.2 0.7
+20240222
+Mariana Rodrigues Barbosa
+5.4 4.7 1.9
+20240223
+Larissa Alves Souza
+2.8 9.8 2.5
+20240224
+Maria Santos Ribeiro
+1.6 8.6 5.9
+20240225
+Pedro Ferreira Silva
+7.9 1.5 1.2
+20240226
+Davi Alves Martins
+5.8 5.4 1.2
+20240227
+Guilherme Lopes Carvalho
+1.0 5.0 8.5
+20240228
+Helena Lopes Santos
+4.0 3.9 1.7
+20240229
+Lucas Vieira Martins
+5.4 8.4 0.8
+20240230
+Rafael Ribeiro Oliveira
+2.8 9.6 8.1
+20240231
+Letícia Martins Pereira
+2.6 5.4 1.4
+20240232
+Davi Gomes Lopes
+3.3 1.8 6.1
+20240233
+Bernardo Silva Lima
+1.0 0.1 8.5
+20240234
+Arthur Fernandes Barbosa
+5.4 4.7 9.0
+20240235
+Larissa Oliveira Ferreira
+2.5 6.7 5.5
+20240236
+Guilherme Barbosa Lima
+4.6 6.6 2.5
+20240237
+Ana Lopes Soares
+9.3 4.4 7.5
+20240238
+Gustavo Lima Vieira
+4.1 1.4 2.9
+20240239
+Lucas Santos Ferreira
+7.1 3.1 8.4
+20240240
+Beatriz Soares Alves
+3.0 1.3 3.8
+20240241
+Gabriel Lima Pereira
+4.5 2.0 1.5
+20240242
+Guilherme Alves Almeida
+9.8 5.9 3.5
+20240243
+Pedro Oliveira Santos
+3.2 7.2 6.6
+20240244
+Larissa Martins Alves
+3.3 8.1 7.3
+20240245
+Davi Santos Soares
+8.9 5.2 9.1
+20240246
+Felipe Fernandes Silva
+7.8 4.5 5.6
+20240247
+Rafael Gomes Ferreira
+2.9 5.8 6.2
+20240248
+Gabriel Ribeiro Lima
+7.5 8.2 5.7
+20240249
+Gabriel Alves Carvalho
+0.8 9.4 3.7
+20240250
+Guilherme Lima Pereira
+7.9 0.8 2.4
+20240251
+Camila Pereira Ferreira
+3.7 0.1 1.8
+20240252
+Vitor Ferreira Costa
+7.1 2.8 7.6
+20240253
+Enzo Martins Carvalho
+7.8 1.9 9.2
+20240254
+Arthur Ribeiro Pereira
+0.7 8.4 0.6
+20240255
+Helena Barbosa Oliveira
+6.1 6.2 4.2
+20240256
+Lucas Oliveira Rodrigues
+3.7 2.3 9.7
+20240257
+Vitor Ribeiro Soares
+3.0 7.7 2.9
+20240258
+Arthur Santos Oliveira
+1.0 1.6 3.1
+20240259
+Gabriel Ribeiro Soares
+5.6 8.9 2.0
+20240260
+Ana Santos Fernandes
+9.1 4.0 5.4
+20240261
+Gabriel Oliveira Santos
+4.0 0.1 5.2
+20240262
+Matheus Santos Costa
+3.0 5.8 1.6
+20240263
+Helena Souza Vieira
+5.3 2.2 9.2
+20240264
+Heitor Pereira Oliveira
+6.6 9.5 7.5
+20240265
+Enzo Lopes Martins
+1.3 5.0 6.6
+20240266
+Letícia Carvalho Martins
+2.0 2.7 2.7
+20240267
+Mariana Lima Santos
+4.5 3.3 2.6
+20240268
+Mariana Santos Almeida
+8.9 2.4 7.8
+20240269
+Heitor Lima Soares
+4.9 1.9 7.7
+20240270
+Bernardo Lopes Barbosa
+6.3 9.5 3.1
+20240271
+Heitor Alves Ferreira
+1.5 8.5 4.6
+20240272
+Mariana Carvalho Fernandes
+6.9 2.0 6.2
+20240273
+Isabela Vieira Pereira
+9.2 2.9 8.8
+20240274
+Lucas Martins Almeida
+8.4 9.9 0.4
+20240275
+Matheus Silva Pereira
+9.1 9.3 5.1
+20240276
+Lucas Almeida Barbosa
+8.8 6.1 0.7
+20240277
+Enzo Rodrigues Pereira
+3.6 4.9 6.6
+20240278
+Camila Soares Oliveira
+8.0 8.7 2.6
+20240279
+Gabriel Soares Alves
+5.9 4.0 3.6
+20240280
+Helena Alves Martins
+1.5 7.6 5.4
+20240281
+Alice Ribeiro Barbosa
+4.4 2.0 5.8
+20240282
+Isabela Vieira Carvalho
+8.8 0.4 8.0
+20240283
+Camila Pereira Ribeiro
+10.0 7.5 1.3
+20240284
+Alice Ferreira Fernandes
+4.0 1.8 7.5
+20240285
+Heitor Fernandes Santos
+2.6 2.7 6.3
+20240286
+Felipe Barbosa Vieira
+9.4 3.3 0.4
+20240287
+Larissa Lopes Ribeiro
+7.3 8.8 3.9
+20240288
+Isabela Carvalho Soares
+4.6 0.2 2.9
+20240289
+Camila Lopes Vieira
+4.0 8.6 0.1
+20240290
+Valentina Souza Souza
+6.3 1.8 5.5
+20240291
+Arthur Oliveira Alves
+8.9 8.2 8.3
+20240292
+Helena Santos Gomes
+0.5 5.0 1.5
+20240293
+Arthur Gomes Pereira
+6.3 5.7 9.0
+20240294
+Mariana Soares Vieira
+7.9 3.1 7.4
+20240295
+Felipe Santos Rodrigues
+3.7 2.6 10.0
+20240296
+Alice Pereira Lopes
+7.1 7.9 2.7
+20240297
+Vitor Alves Lima
+4.5 0.6 9.6
+20240298
+Valentina Ferreira Martins
+3.7 1.8 1.6
+20240299
+Vinícius Costa Ferreira
+8.9 4.4 5.9
+20240300
+Isabela Soares Barbosa
+1.2 2.3 4.3
+20240301
+Julia Ribeiro Fernandes
+1.9 2.3 2.4
+20240302
+Lucas Santos Barbosa
+8.6 4.4 4.3
+20240303
+Pedro Soares Fernandes
+2.9 3.8 7.7
+20240304
+Gustavo Rodrigues Costa
+9.0 2.7 3.4
+20240305
+Julia Almeida Barbosa
+9.4 5.2 8.5
+20240306
+Julia Ribeiro Fernandes
+7.2 0.8 2.3
+20240307
+Davi Almeida Soares
+1.5 8.8 0.6
+20240308
+Larissa Carvalho Costa
+3.8 6.5 6.1
+20240309
+Guilherme Gomes Ribeiro
+5.4 8.5 7.8
+20240310
+Mariana Silva Gomes
+0.8 3.4 5.9
+20240311
+Amanda Lopes Almeida
+4.1 6.6 6.8
+20240312
+Enzo Lima Santos
+7.6 0.6 9.5
+20240313
+Valentina Oliveira Alves
+8.1 8.0 9.0
+20240314
+Camila Souza Gomes
+7.4 0.5 1.7
+20240315
+Matheus Martins Rodrigues
+3.4 9.8 0.2
+20240316
+Lucas Ribeiro Rodrigues
+5.3 4.8 4.7
+20240317
+Arthur Costa Silva
+9.0 8.5 4.4
+20240318
+Vinícius Rodrigues Fernandes
+4.6 1.7 0.5
+20240319
+Beatriz Lopes Ribeiro
+7.3 5.6 6.4
+20240320
+Mariana Gomes Pereira
+4.3 9.5 5.9
+20240321
+Amanda Almeida Costa
+5.8 1.2 3.9
+20240322
+Julia Ferreira Soares
+3.7 5.6 9.2
+20240323
+Pedro Gomes Barbosa
+4.4 9.1 4.2
+20240324
+Maria Rodrigues Ferreira
+2.4 6.7 9.3
+20240325
+Pedro Vieira Alves
+5.0 6.1 5.3
+20240326
+Gabriel Pereira Santos
+8.4 0.2 4.8
+20240327
+Pedro Souza Silva
+9.0 2.4 6.0
+20240328
+Alice Ribeiro Alves
+8.2 9.1 2.7
+20240329
+Gustavo Carvalho Soares
+3.9 1.4 3.4
+20240330
+Ana Fernandes Souza
+7.4 1.1 6.5
+20240331
+Matheus Santos Ribeiro
+4.9 5.5 9.6
+20240332
+Gabriel Martins Silva
+9.3 6.2 0.3
+20240333
+Felipe Fernandes Almeida
+0.7 9.1 9.8
+20240334
+Amanda Santos Costa
+6.7 8.5 1.4
+20240335
+Helena Carvalho Souza
+7.3 0.6 1.9
+20240336
+Sophia Lima Gomes
+5.0 5.7 2.8
+20240337
+Letícia Carvalho Vieira
+0.0 8.5 6.2
+20240338
+Larissa Oliveira Soares
+4.3 4.3 3.9
+20240339
+Vinícius Lima Almeida
+0.6 5.4 3.8
+20240340
+Julia Souza Rodrigues
+1.7 8.8 9.1
+20240341
+Enzo Vieira Martins
+3.1 4.0 3.7
+20240342
+Mariana Martins Carvalho
+9.3 6.0 1.3
+20240343
+Vinícius Costa Costa
+6.5 5.8 0.1
+20240344
+Julia Ribeiro Santos
+1.3 3.4 2.3
+20240345
+Bernardo Pereira Soares
+9.7 2.9 7.7
+20240346
+Rafael Santos Vieira
+2.6 6.1 1.5
+20240347
+Amanda Oliveira Lima
+7.4 9.2 0.7
+20240348
+Vinícius Alves Barbosa
+8.1 0.2 8.4
+20240349
+Laura Pereira Pereira
+3.6 1.9 9.0
+20240350
+Letícia Gomes Pereira
+3.0 7.8 3.9
+20240351
+Enzo Barbosa Martins
+6.5 4.3 1.9
+20240352
+Letícia Lima Rodrigues
+8.7 2.9 1.4
+20240353
+Guilherme Rodrigues Lopes
+6.1 1.6 8.3
+20240354
+Ana Santos Vieira
+2.7 3.7 3.3
+20240355
+Julia Rodrigues Vieira
+3.7 0.1 4.7
+20240356
+Arthur Soares Fernandes
+8.7 1.5 4.8
+20240357
+Pedro Pereira Rodrigues
+2.8 0.5 5.2
+20240358
+Maria Soares Almeida
+7.1 9.9 5.3
+20240359
+Amanda Oliveira Pereira
+4.1 3.1 7.0
+20240360
+Pedro Alves Lima
+4.2 7.4 2.7
+20240361
+Mariana Ferreira Gomes
+8.0 3.4 7.9
+20240362
+Sophia Carvalho Lima
+9.8 5.6 6.5
+20240363
+Heitor Santos Vieira
+8.8 6.0 10.0
+20240364
+Julia Costa Carvalho
+5.1 6.8 9.5
+20240365
+Bernardo Barbosa Oliveira
+1.8 6.0 2.8
+20240366
+Matheus Pereira Almeida
+9.5 6.4 1.8
+20240367
+Larissa Pereira Santos
+3.9 8.1 9.8
+20240368
+Letícia Barbosa Costa
+5.1 8.7 3.3
+20240369
+Alice Lopes Oliveira
+3.3 9.3 8.9
+20240370
+Valentina Barbosa Lima
+4.0 3.9 1.3
+20240371
+Camila Carvalho Carvalho
+1.0 1.9 4.3
+20240372
+Letícia Ribeiro Lopes
+4.3 8.5 3.0
+20240373
+Larissa Ribeiro Santos
+2.3 7.1 8.6
+20240374
+Mariana Oliveira Lopes
+4.0 1.9 0.9
+20240375
+Beatriz Gomes Fernandes
+9.9 9.3 7.8
+20240376
+Isabela Vieira Alves
+7.4 1.2 9.7
+20240377
+Laura Alves Barbosa
+0.6 6.2 8.8
+20240378
+Amanda Ribeiro Vieira
+1.8 0.8 1.0
+20240379
+Beatriz Souza Fernandes
+5.7 2.7 2.2
+20240380
+Julia Lima Almeida
+5.5 9.4 1.9
+20240381
+Felipe Ferreira Pereira
+3.8 7.2 3.5
+20240382
+Davi Silva Vieira
+5.9 6.5 6.1
+20240383
+Mariana Costa Soares
+0.4 6.3 1.8
+20240384
+Enzo Martins Rodrigues
+5.9 0.7 8.0
+20240385
+Enzo Barbosa Almeida
+7.1 2.6 1.0
+20240386
+Felipe Rodrigues Lima
+4.6 8.0 6.9
+20240387
+Gabriel Alves Souza
+3.8 9.0 1.1
+20240388
+Maria Fernandes Barbosa
+4.1 5.1 0.2
+20240389
+Sophia Ferreira Santos
+3.2 7.1 4.2
+20240390
+Gabriel Santos Almeida
+6.7 3.6 9.9
+20240391
+Laura Vieira Pereira
+1.4 5.1 0.7
+20240392
+Valentina Lopes Oliveira
+2.7 6.3 4.1
+20240393
+Davi Martins Barbosa
+5.0 6.1 8.6
+20240394
+Alice Ferreira Rodrigues
+9.5 2.5 5.6
+20240395
+Helena Rodrigues Lima
+4.5 5.7 9.6
+20240396
+Mariana Carvalho Rodrigues
+6.2 5.6 0.9
+20240397
+Matheus Almeida Fernandes
+4.6 7.7 5.9
+20240398
+Heitor Vieira Ferreira
+4.9 2.7 5.2
+20240399
+Heitor Soares Silva
+2.5 4.5 5.3
+20240400
+Maria Gomes Ferreira
+4.1 1.7 7.2
+20240401
+Bernardo Costa Rodrigues
+3.4 7.9 5.7
+20240402
+Arthur Lima Lima
+3.4 2.2 7.8
+20240403
+Guilherme Lima Almeida
+5.4 2.6 3.5
+20240404
+Beatriz Lopes Oliveira
+4.8 5.6 4.4
+20240405
+Isabela Santos Souza
+2.3 9.6 6.9
+20240406
+Bernardo Costa Silva
+4.6 4.6 6.9
+20240407
+Helena Costa Martins
+5.1 9.2 1.5
+20240408
+Beatriz Silva Martins
+6.6 0.9 4.4
+20240409
+Guilherme Silva Vieira
+3.7 2.5 0.4
+20240410
+Vitor Almeida Gomes
+1.0 2.9 5.0
+20240411
+Camila Almeida Ferreira
+3.3 8.0 4.5
+20240412
+Camila Lopes Pereira
+8.6 0.5 9.2
+20240413
+Felipe Gomes Ferreira
+3.5 5.4 1.8
+20240414
+Pedro Costa Oliveira
+2.3 7.4 0.1
+20240415
+Enzo Gomes Barbosa
+9.3 9.7 2.9
+20240416
+Arthur Rodrigues Gomes
+7.5 3.4 8.7
+20240417
+Isabela Martins Fernandes
+2.0 2.4 9.1
+20240418
+Isabela Pereira Santos
+8.5 3.5 0.5
+20240419
+Davi Ribeiro Gomes
+8.6 0.0 6.3
+20240420
+Rafael Ferreira Lima
+5.2 7.7 0.7
+20240421
+Ana Ribeiro Pereira
+0.2 0.9 9.1
+20240422
+Bernardo Oliveira Ferreira
+4.0 5.9 1.3
+20240423
+Vitor Gomes Barbosa
+2.7 2.2 8.6
+20240424
+Arthur Almeida Soares
+8.2 8.0 5.6
+20240425
+Camila Costa Soares
+6.7 3.9 4.1
+20240426
+Arthur Silva Lopes
+0.7 2.8 1.7
+20240427
+Rafael Silva Soares
+8.9 9.6 8.7
+20240428
+Lucas Oliveira Pereira
+2.4 9.2 7.2
+20240429
+Camila Rodrigues Gomes
+6.3 7.6 8.3
+20240430
+Mariana Alves Lima
+4.7 8.7 7.5
+20240431
+Mariana Costa Lopes
+2.7 7.3 7.2
+20240432
+Vitor Martins Santos
+9.1 1.3 5.2
+20240433
+Enzo Lima Pereira
+0.5 7.9 9.0
+20240434
+Valentina Carvalho Carvalho
+1.8 2.3 3.3
+20240435
+Felipe Barbosa Santos
+8.8 1.2 9.8
+20240436
+Julia Carvalho Barbosa
+4.0 5.6 9.4
+20240437
+Gustavo Lopes Fernandes
+0.5 3.1 4.0
+20240438
+Helena Almeida Fernandes
+4.3 8.5 9.4
+20240439
+Sophia Almeida Lima
+4.0 2.7 2.3
+20240440
+Gustavo Silva Pereira
+6.7 5.8 6.5
+20240441
+Felipe Vieira Lopes
+7.3 0.5 9.8
+20240442
+Mariana Rodrigues Almeida
+5.9 3.0 2.6
+20240443
+Lucas Ribeiro Lima
+6.8 0.3 6.6
+20240444
+Camila Oliveira Lima
+5.1 6.5 9.3
+20240445
+Vitor Fernandes Barbosa
+1.4 1.8 4.3
+20240446
+Maria Almeida Lopes
+8.8 4.0 8.1
+20240447
+Vinícius Soares Costa
+2.3 2.4 9.2
+20240448
+Guilherme Alves Costa
+4.0 8.5 7.9
+20240449
+Letícia Carvalho Soares
+5.6 0.2 1.6
+20240450
+Felipe Souza Fernandes
+8.1 0.9 6.9
+20240451
+Guilherme Costa Almeida
+8.8 0.7 4.9
+20240452
+Isabela Carvalho Gomes
+7.4 1.6 6.8
+20240453
+Heitor Ribeiro Costa
+2.6 2.4 1.8
+20240454
+Arthur Santos Ferreira
+4.6 8.4 1.9
+20240455
+Beatriz Souza Silva
+7.5 1.8 7.4
+20240456
+Sophia Souza Carvalho
+5.8 6.2 7.2
+20240457
+Bernardo Souza Ribeiro
+0.3 3.4 7.6
+20240458
+Gabriel Alves Carvalho
+1.5 8.9 9.4
+20240459
+Amanda Oliveira Almeida
+1.3 3.1 1.4
+20240460
+Amanda Vieira Lopes
+7.2 7.1 10.0
+20240461
+Alice Fernandes Costa
+2.0 6.1 3.9
+20240462
+Amanda Soares Costa
+8.8 6.5 1.5
+20240463
+Arthur Pereira Costa
+5.1 8.0 6.9
+20240464
+Sophia Carvalho Almeida
+2.4 4.3 4.4
+20240465
+Davi Carvalho Lima
+9.6 4.0 0.7
+20240466
+Letícia Vieira Rodrigues
+1.6 7.3 9.5
+20240467
+Heitor Oliveira Soares
+1.2 1.9 5.9
+20240468
+Gabriel Fernandes Souza
+7.5 9.4 5.6
+20240469
+Felipe Vieira Silva
+4.2 1.8 4.7
+20240470
+Gabriel Ferreira Vieira
+3.7 7.9 4.4
+20240471
+Alice Silva Alves
+7.5 1.1 3.3
+20240472
+Heitor Vieira Gomes
+0.3 0.5 0.7
+20240473
+Helena Santos Ferreira
+8.7 7.3 2.8
+20240474
+Maria Carvalho Almeida
+0.2 1.7 1.4
+20240475
+Ana Fernandes Martins
+9.7 7.0 7.6
+20240476
+Lucas Santos Ribeiro
+2.9 6.2 8.4
+20240477
+Ana Martins Alves
+7.0 1.3 9.8
+20240478
+Gustavo Rodrigues Pereira
+9.9 9.2 2.2
+20240479
+Enzo Lopes Lima
+2.1 6.7 4.8
+20240480
+Ana Souza Souza
+1.1 0.2 3.7
+20240481
+Mariana Soares Ribeiro
+7.7 4.6 2.0
+20240482
+Isabela Oliveira Lopes
+4.8 7.0 3.2
+20240483
+Vitor Vieira Martins
+3.8 6.5 3.7
+20240484
+Guilherme Almeida Silva
+2.0 1.9 0.1
+20240485
+Lucas Silva Rodrigues
+3.3 4.2 5.5
+20240486
+Matheus Ferreira Oliveira
+1.6 3.8 4.2
+20240487
+Arthur Gomes Silva
+3.3 1.1 6.4
+20240488
+Sophia Souza Alves
+0.3 9.5 9.5
+20240489
+Helena Gomes Martins
+7.3 1.3 7.6
+20240490
+Lucas Carvalho Souza
+1.8 5.6 3.6
+20240491
+Sophia Rodrigues Souza
+8.0 2.4 9.9
+20240492
+Gabriel Fernandes Silva
+0.6 3.8 6.7
+20240493
+Pedro Martins Ferreira
+7.4 8.0 3.0
+20240494
+Bernardo Ribeiro Pereira
+7.5 8.4 1.1
+20240495
+Valentina Lopes Santos
+2.3 3.8 5.8
+20240496
+Valentina Gomes Ferreira
+0.3 5.6 1.7
+20240497
+Isabela Ferreira Vieira
+0.3 3.4 3.9
+20240498
+Amanda Silva Lima
+6.2 5.8 8.1
+20240499
+Beatriz Lima Alves
+5.2 1.7 5.7
+20240500
+Beatriz Almeida Carvalho
+2.3 6.9 7.0
+20240501
+Vitor Barbosa Lopes
+1.2 7.0 3.1
+20240502
+Guilherme Ribeiro Vieira
+9.7 7.0 9.8
+20240503
+Vinícius Alves Soares
+6.1 6.4 2.9
+20240504
+Camila Ferreira Souza
+3.1 6.7 1.9
+20240505
+Guilherme Lima Silva
+8.7 6.3 2.2
+20240506
+Larissa Costa Lopes
+9.6 0.9 6.4
+20240507
+Matheus Barbosa Gomes
+5.8 5.8 8.2
+20240508
+Guilherme Vieira Silva
+0.4 8.7 5.6
+20240509
+Alice Vieira Lopes
+0.6 2.5 7.5
+20240510
+Amanda Alves Lopes
+5.5 6.9 5.1
+20240511
+Rafael Oliveira Costa
+1.5 0.5 0.7
+20240512
+Vitor Silva Silva
+4.9 1.1 7.9
+20240513
+Pedro Lima Pereira
+7.3 8.2 7.0
+20240514
+Alice Carvalho Ferreira
+0.2 1.7 3.8
+20240515
+Letícia Gomes Ribeiro
+7.1 5.6 3.3
+20240516
+Pedro Rodrigues Silva
+0.7 4.9 4.7
+20240517
+Laura Pereira Costa
+9.7 2.7 4.9
+20240518
+Vitor Almeida Barbosa
+3.0 1.2 5.3
+20240519
+Vitor Vieira Gomes
+3.1 2.2 5.3
+20240520
+Camila Barbosa Oliveira
+0.1 5.1 8.8
+20240521
+Arthur Alves Silva
+1.4 4.7 9.8
+20240522
+Valentina Ferreira Vieira
+8.2 6.4 8.5
+20240523
+Enzo Ferreira Ferreira
+6.1 2.4 6.2
+20240524
+Sophia Rodrigues Lima
+8.1 9.6 7.0
+20240525
+Pedro Martins Fernandes
+2.6 6.3 3.3
+20240526
+Camila Oliveira Lopes
+6.9 6.3 3.5
+20240527
+Camila Ferreira Lopes
+0.8 9.0 8.8
+20240528
+Felipe Costa Fernandes
+1.8 2.1 5.1
+20240529
+Alice Lopes Gomes
+6.9 6.9 6.0
+20240530
+Valentina Soares Oliveira
+6.3 3.7 4.0
+20240531
+Gabriel Oliveira Lopes
+9.0 0.8 8.2
+20240532
+Helena Lopes Vieira
+6.2 1.3 1.0
+20240533
+Bernardo Santos Barbosa
+1.5 2.2 1.3
+20240534
+Lucas Silva Almeida
+2.2 8.4 9.4
+20240535
+Beatriz Barbosa Ferreira
+7.1 5.0 0.5
+20240536
+Heitor Carvalho Gomes
+9.5 0.7 6.2
+20240537
+Rafael Lima Silva
+3.4 9.9 9.7
+20240538
+Letícia Ferreira Martins
+0.8 5.5 6.2
+20240539
+Felipe Lopes Silva
+5.1 1.0 2.9
+20240540
+Isabela Gomes Oliveira
+8.5 5.6 3.8
+20240541
+Julia Pereira Soares
+0.2 8.9 0.3
+20240542
+Guilherme Almeida Pereira
+9.9 9.5 2.5
+20240543
+Bernardo Santos Almeida
+7.2 3.4 2.4
+20240544
+Maria Rodrigues Ferreira
+7.3 9.3 7.0
+20240545
+Laura Barbosa Vieira
+4.7 5.4 5.7
+20240546
+Felipe Martins Martins
+4.6 4.1 0.4
+20240547
+Helena Barbosa Costa
+2.5 5.7 0.3
+20240548
+Ana Oliveira Vieira
+3.7 3.2 0.5
+20240549
+Pedro Barbosa Lima
+6.0 9.4 9.4
+20240550
+Arthur Oliveira Martins
+1.8 6.9 6.8
+20240551
+Lucas Souza Martins
+5.8 5.4 8.4
+20240552
+Lucas Santos Pereira
+3.6 9.9 0.5
+20240553
+Mariana Barbosa Lima
+4.5 2.3 0.9
+20240554
+Vinícius Pereira Ribeiro
+5.5 8.2 1.9
+20240555
+Sophia Ferreira Martins
+4.9 9.6 9.0
+20240556
+Bernardo Souza Lima
+1.3 9.5 9.2
+20240557
+Alice Pereira Alves
+6.6 8.3 3.0
+20240558
+Gabriel Ferreira Vieira
+8.5 1.0 9.3
+20240559
+Felipe Ferreira Barbosa
+7.5 9.9 8.1
+20240560
+Alice Soares Ribeiro
+8.4 9.0 8.6
+20240561
+Sophia Almeida Fernandes
+0.4 6.1 7.0
+20240562
+Matheus Almeida Vieira
+0.4 6.8 2.5
+20240563
+Sophia Souza Alves
+6.8 4.4 6.7
+20240564
+Julia Lopes Ferreira
+3.2 3.4 1.9
+20240565
+Felipe Carvalho Vieira
+8.5 0.8 4.0
+20240566
+Gustavo Oliveira Soares
+5.8 7.3 7.9
+20240567
+Arthur Silva Soares
+5.0 6.6 4.4
+20240568
+Larissa Costa Santos
+7.0 6.4 9.4
+20240569
+Maria Soares Fernandes
+5.5 2.3 4.7
+20240570
+Letícia Pereira Soares
+0.6 3.5 7.2
+20240571
+Maria Souza Oliveira
+1.7 5.2 7.2
+20240572
+Laura Martins Silva
+9.2 7.4 6.6
+20240573
+Vitor Alves Oliveira
+1.8 6.0 4.5
+20240574
+Camila Carvalho Ribeiro
+3.3 0.3 3.7
+20240575
+Rafael Oliveira Vieira
+2.8 2.3 5.9
+20240576
+Enzo Lima Souza
+9.4 7.4 1.9
+20240577
+Sophia Carvalho Santos
+9.3 10.0 7.9
+20240578
+Camila Silva Souza
+2.3 0.8 8.2
+20240579
+Mariana Lima Santos
+5.7 5.4 7.7
+20240580
+Alice Pereira Oliveira
+8.8 5.7 0.8
+20240581
+Camila Rodrigues Lima
+5.3 3.6 2.0
+20240582
+Heitor Ribeiro Carvalho
+6.9 3.4 4.0
+20240583
+Vinícius Carvalho Silva
+4.5 9.0 9.1
+20240584
+Maria Alves Santos
+2.5 3.5 5.5
+20240585
+Ana Ribeiro Gomes
+5.9 0.7 8.3
+20240586
+Rafael Barbosa Barbosa
+7.4 6.5 0.8
+20240587
+Matheus Alves Fernandes
+7.7 5.3 7.3
+20240588
+Bernardo Souza Carvalho
+1.2 8.6 3.7
+20240589
+Davi Martins Almeida
+3.7 6.8 9.3
+20240590
+Gabriel Fernandes Santos
+0.6 6.9 9.0
+20240591
+Laura Ferreira Fernandes
+6.9 8.7 4.1
+20240592
+Vinícius Lopes Soares
+5.5 0.4 5.1
+20240593
+Valentina Costa Vieira
+7.7 0.6 4.1
+20240594
+Felipe Ribeiro Martins
+4.8 1.5 9.8
+20240595
+Vitor Gomes Souza
+7.2 0.2 0.4
+20240596
+Beatriz Alves Santos
+7.3 9.9 0.7
+20240597
+Ana Lopes Ferreira
+7.3 8.3 0.2
+20240598
+Larissa Barbosa Fernandes
+0.5 8.1 9.6
+20240599
+Enzo Barbosa Gomes
+5.4 9.7 3.7
+20240600
+Julia Alves Gomes
+2.2 6.3 9.9
+20240601
+Pedro Santos Fernandes
+6.7 0.8 9.5
+20240602
+Rafael Martins Vieira
+8.8 4.1 4.9
+20240603
+Arthur Soares Rodrigues
+1.5 6.3 7.3
+20240604
+Vitor Santos Lopes
+2.7 6.2 6.6
+20240605
+Maria Soares Vieira
+2.2 2.1 0.4
+20240606
+Felipe Martins Almeida
+3.7 1.7 0.9
+20240607
+Gustavo Barbosa Costa
+2.0 1.7 5.6
+20240608
+Matheus Lima Rodrigues
+9.3 2.4 6.1
+20240609
+Amanda Martins Costa
+5.8 5.0 7.5
+20240610
+Laura Oliveira Gomes
+8.4 9.0 8.9
+20240611
+Pedro Pereira Rodrigues
+9.1 1.0 4.0
+20240612
+Beatriz Lopes Alves
+8.1 9.2 0.9
+20240613
+Laura Alves Ribeiro
+2.4 3.0 4.9
+20240614
+Gabriel Lima Fernandes
+5.2 0.4 4.1
+20240615
+Guilherme Lopes Santos
+9.6 6.5 7.0
+20240616
+Camila Souza Carvalho
+5.6 2.0 5.6
+20240617
+Julia Pereira Santos
+4.2 7.6 1.0
+20240618
+Helena Oliveira Barbosa
+4.1 0.1 0.5
+20240619
+Pedro Vieira Oliveira
+6.3 5.1 9.6
+20240620
+Larissa Pereira Santos
+4.7 0.5 4.2
+20240621
+Arthur Lima Barbosa
+4.3 1.6 0.2
+20240622
+Ana Carvalho Gomes
+0.8 7.8 5.1
+20240623
+Ana Souza Vieira
+9.6 1.7 4.0
+20240624
+Lucas Ferreira Alves
+5.5 9.5 1.2
+20240625
+Helena Oliveira Lopes
+8.6 9.3 1.5
+20240626
+Amanda Soares Gomes
+8.1 6.3 1.2
+20240627
+Ana Barbosa Souza
+7.1 8.3 0.8
+20240628
+Pedro Ribeiro Vieira
+9.4 10.0 8.8
+20240629
+Pedro Alves Vieira
+7.1 9.4 6.0
+20240630
+Larissa Costa Rodrigues
+5.1 6.2 4.0
+20240631
+Alice Ferreira Martins
+4.1 4.2 6.1
+20240632
+Maria Pereira Lopes
+6.4 4.2 7.1
+20240633
+Rafael Carvalho Carvalho
+7.3 5.9 9.2
+20240634
+Sophia Fernandes Alves
+5.6 8.3 6.7
+20240635
+Mariana Alves Martins
+1.2 9.0 6.2
+20240636
+Amanda Carvalho Oliveira
+3.9 1.1 4.7
+20240637
+Gustavo Santos Martins
+8.9 3.3 3.4
+20240638
+Larissa Almeida Lima
+6.8 9.0 4.6
+20240639
+Valentina Oliveira Santos
+3.9 2.6 2.9
+20240640
+Maria Costa Costa
+8.3 4.7 1.8
+20240641
+Gabriel Lima Costa
+8.0 3.8 5.2
+20240642
+Vinícius Rodrigues Ferreira
+0.2 0.4 5.2
+20240643
+Enzo Barbosa Alves
+4.7 6.7 9.4
+20240644
+Mariana Fernandes Rodrigues
+1.5 0.3 6.9
+20240645
+Julia Ferreira Ribeiro
+3.0 7.6 6.0
+20240646
+Matheus Alves Almeida
+7.5 4.4 2.3
+20240647
+Mariana Ferreira Vieira
+8.1 2.9 5.1
+20240648
+Gabriel Barbosa Vieira
+2.2 3.8 6.5
+20240649
+Maria Ferreira Santos
+5.9 5.4 6.3
+20240650
+Lucas Rodrigues Barbosa
+1.0 4.5 3.1
+20240651
+Sophia Pereira Vieira
+0.4 8.9 5.5
+20240652
+Enzo Pereira Lima
+7.1 1.0 1.5
+20240653
+Vitor Martins Ribeiro
+9.8 8.6 9.1
+20240654
+Valentina Vieira Costa
+6.5 5.9 2.2
+20240655
+Lucas Vieira Silva
+0.7 5.0 3.9
+20240656
+Ana Gomes Fernandes
+0.2 1.5 8.4
+20240657
+Mariana Lopes Barbosa
+2.0 0.0 8.2
+20240658
+Mariana Lima Ferreira
+5.6 0.7 8.0
+20240659
+Beatriz Carvalho Alves
+1.3 1.1 6.2
+20240660
+Ana Silva Ribeiro
+5.3 1.8 8.4
+20240661
+Vinícius Carvalho Lopes
+3.0 8.8 0.7
+20240662
+Davi Ferreira Gomes
+3.1 8.2 5.3
+20240663
+Enzo Silva Gomes
+2.6 0.7 1.1
+20240664
+Gustavo Rodrigues Costa
+7.6 1.6 5.1
+20240665
+Heitor Ferreira Ferreira
+7.2 2.4 8.0
+20240666
+Pedro Ferreira Souza
+8.1 3.9 5.2
+20240667
+Isabela Rodrigues Souza
+4.9 1.2 8.0
+20240668
+Ana Silva Santos
+5.6 4.1 0.4
+20240669
+Julia Fernandes Lima
+1.0 9.8 3.7
+20240670
+Isabela Alves Santos
+5.0 2.5 8.4
+20240671
+Laura Barbosa Fernandes
+0.2 9.7 7.8
+20240672
+Helena Martins Ribeiro
+3.8 3.5 9.1
+20240673
+Arthur Oliveira Silva
+9.8 1.0 9.5
+20240674
+Pedro Almeida Gomes
+2.2 4.7 5.0
+20240675
+Guilherme Gomes Ribeiro
+0.9 7.6 9.6
+20240676
+Maria Almeida Santos
+7.9 4.7 6.1
+20240677
+Ana Carvalho Fernandes
+3.6 8.4 8.1
+20240678
+Gabriel Gomes Ferreira
+1.6 4.8 1.6
+20240679
+Alice Lopes Soares
+3.3 4.6 9.7
+20240680
+Lucas Fernandes Ferreira
+0.5 9.5 6.3
+20240681
+Julia Fernandes Souza
+7.7 5.5 8.7
+20240682
+Gabriel Santos Pereira
+9.5 7.8 0.0
+20240683
+Enzo Barbosa Alves
+0.7 6.0 8.3
+20240684
+Letícia Rodrigues Gomes
+0.8 6.6 0.7
+20240685
+Gabriel Gomes Alves
+8.2 6.8 2.5
+20240686
+Heitor Santos Martins
+8.0 8.3 8.5
+20240687
+Vitor Soares Souza
+1.5 7.6 1.1
+20240688
+Amanda Lima Lopes
+8.0 1.9 0.6
+20240689
+Guilherme Soares Fernandes
+3.0 9.8 8.6
+20240690
+Vitor Rodrigues Lima
+4.4 8.3 6.7
+20240691
+Mariana Pereira Vieira
+2.3 2.7 8.4
+20240692
+Gabriel Martins Gomes
+9.0 8.9 1.9
+20240693
+Vitor Fernandes Pereira
+8.0 6.0 6.3
+20240694
+Ana Carvalho Lopes
+6.7 1.5 6.0
+20240695
+Davi Souza Ribeiro
+7.5 2.4 6.6
+20240696
+Felipe Silva Alves
+6.3 1.7 1.2
+20240697
+Sophia Costa Martins
+9.3 8.4 8.3
+20240698
+Mariana Oliveira Fernandes
+3.5 7.9 5.3
+20240699
+Enzo Costa Almeida
+3.7 9.4 1.1
+20240700
+Helena Soares Pereira
+8.1 9.4 6.5
+20240701
+Maria Silva Carvalho
+7.0 3.9 3.3
+20240702
+Helena Lopes Barbosa
+4.1 0.3 9.9
+20240703
+Beatriz Rodrigues Rodrigues
+1.1 4.4 8.3
+20240704
+Guilherme Fernandes Carvalho
+2.2 8.1 5.0
+20240705
+Heitor Ribeiro Barbosa
+0.5 4.1 9.5
+20240706
+Rafael Ribeiro Alves
+6.6 6.3 6.5
+20240707
+Sophia Fernandes Carvalho
+5.7 8.0 1.1
+20240708
+Letícia Vieira Santos
+0.2 5.8 2.6
+20240709
+Guilherme Lopes Oliveira
+5.3 3.2 7.5
+20240710
+Gabriel Costa Vieira
+3.7 0.7 7.9
+20240711
+Bernardo Ribeiro Ribeiro
+3.6 2.2 6.0
+20240712
+Valentina Costa Carvalho
+3.1 6.0 2.7
+20240713
+Isabela Barbosa Ferreira
+4.5 8.3 1.0
+20240714
+Mariana Gomes Alves
+9.3 9.2 2.1
+20240715
+Valentina Rodrigues Lima
+6.4 6.9 7.1
+20240716
+Maria Souza Oliveira
+8.0 3.1 4.0
+20240717
+Heitor Ferreira Rodrigues
+0.4 0.3 1.6
+20240718
+Maria Silva Carvalho
+9.1 1.9 9.8
+20240719
+Mariana Lopes Costa
+8.2 0.6 7.3
+20240720
+Laura Soares Vieira
+5.1 6.2 8.7
+20240721
+Isabela Vieira Soares
+1.3 4.6 8.8
+20240722
+Maria Alves Rodrigues
+6.1 5.5 7.2
+20240723
+Pedro Costa Barbosa
+4.6 0.2 4.9
+20240724
+Heitor Ferreira Almeida
+5.3 2.9 2.8
+20240725
+Alice Rodrigues Silva
+9.1 8.0 0.2
+20240726
+Arthur Gomes Souza
+0.2 5.1 2.2
+20240727
+Helena Vieira Oliveira
+9.2 8.1 8.3
+20240728
+Sophia Gomes Ferreira
+8.5 6.9 1.2
+20240729
+Felipe Ferreira Almeida
+4.7 2.6 0.3
+20240730
+Laura Carvalho Soares
+4.7 6.9 3.3
+20240731
+Valentina Barbosa Alves
+0.9 8.2 3.3
+20240732
+Helena Costa Barbosa
+8.7 0.6 1.2
+20240733
+Alice Lima Santos
+9.2 4.4 5.7
+20240734
+Vitor Pereira Santos
+5.5 7.8 8.6
+20240735
+Mariana Almeida Silva
+5.2 6.4 3.9
+20240736
+Julia Souza Souza
+5.8 2.8 8.1
+20240737
+Valentina Ribeiro Costa
+0.5 4.9 2.5
+20240738
+Guilherme Soares Lima
+8.1 6.8 1.0
+20240739
+Pedro Ribeiro Soares
+2.4 3.4 0.4
+20240740
+Rafael Soares Souza
+7.5 3.6 7.1
+20240741
+Sophia Santos Soares
+2.5 2.0 6.7
+20240742
+Rafael Barbosa Soares
+7.2 0.2 6.6
+20240743
+Isabela Rodrigues Pereira
+1.3 4.3 8.4
+20240744
+Mariana Barbosa Gomes
+6.4 4.6 6.9
+20240745
+Vitor Oliveira Ferreira
+5.6 2.1 6.9
+20240746
+Letícia Almeida Santos
+4.3 3.4 3.1
+20240747
+Heitor Ferreira Rodrigues
+3.6 0.8 0.2
+20240748
+Heitor Carvalho Almeida
+2.4 1.4 2.7
+20240749
+Valentina Gomes Silva
+0.5 5.5 6.1
+20240750
+Felipe Carvalho Rodrigues
+5.7 6.9 0.6
+20240751
+Mariana Rodrigues Vieira
+0.9 6.1 9.3
+20240752
+Vinícius Gomes Fernandes
+7.8 5.6 8.9
+20240753
+Gabriel Oliveira Oliveira
+6.1 3.9 0.2
+20240754
+Alice Soares Soares
+8.3 3.5 3.7
+20240755
+Arthur Barbosa Ribeiro
+4.8 1.1 5.5
+20240756
+Felipe Lopes Fernandes
+3.9 3.4 3.4
+20240757
+Amanda Vieira Almeida
+8.1 8.7 4.8
+20240758
+Beatriz Fernandes Souza
+0.8 3.6 0.4
+20240759
+Maria Gomes Gomes
+9.5 3.3 4.9
+20240760
+Beatriz Alves Oliveira
+4.9 5.8 8.1
+20240761
+Sophia Rodrigues Costa
+4.2 4.8 9.7
+20240762
+Laura Barbosa Souza
+7.1 1.1 3.2
+20240763
+Rafael Lima Carvalho
+5.9 2.2 5.5
+20240764
+Larissa Silva Gomes
+5.9 8.6 1.7
+20240765
+Isabela Lima Fernandes
+1.6 4.8 2.1
+20240766
+Ana Ribeiro Silva
+2.4 7.7 8.0
+20240767
+Isabela Ribeiro Ribeiro
+2.8 3.7 8.4
+20240768
+Letícia Alves Alves
+5.4 1.1 5.1
+20240769
+Arthur Gomes Pereira
+5.8 2.7 6.9
+20240770
+Lucas Almeida Almeida
+9.1 4.8 3.1
+20240771
+Maria Vieira Santos
+9.8 5.5 0.2
+20240772
+Gustavo Barbosa Martins
+1.8 6.0 5.8
+20240773
+Beatriz Martins Carvalho
+3.8 2.5 8.2
+20240774
+Ana Soares Vieira
+1.0 1.5 9.6
+20240775
+Enzo Pereira Oliveira
+9.2 4.5 3.7
+20240776
+Bernardo Vieira Fernandes
+9.1 4.1 2.8
+20240777
+Camila Costa Ribeiro
+2.1 2.4 0.2
+20240778
+Gabriel Gomes Martins
+0.8 9.1 0.0
+20240779
+Vinícius Lopes Barbosa
+5.7 6.8 1.7
+20240780
+Davi Ribeiro Lima
+8.9 3.2 5.7
+20240781
+Valentina Silva Martins
+3.1 3.4 3.5
+20240782
+Julia Souza Almeida
+9.0 7.4 5.5
+20240783
+Letícia Gomes Pereira
+8.7 3.2 5.5
+20240784
+Bernardo Costa Carvalho
+5.1 4.4 0.1
+20240785
+Guilherme Gomes Vieira
+5.2 0.9 4.1
+20240786
+Davi Fernandes Carvalho
+4.8 0.4 7.2
+20240787
+Guilherme Fernandes Soares
+7.3 0.9 1.0
+20240788
+Davi Almeida Alves
+1.5 1.0 8.1
+20240789
+Davi Oliveira Souza
+2.7 9.0 2.8
+20240790
+Mariana Oliveira Martins
+3.8 8.1 5.4
+20240791
+Matheus Vieira Santos
+2.6 7.8 9.6
+20240792
+Lucas Lima Martins
+1.7 0.8 2.9
+20240793
+Matheus Oliveira Santos
+5.4 3.8 6.2
+20240794
+Lucas Vieira Fernandes
+5.5 4.3 0.8
+20240795
+Amanda Rodrigues Alves
+0.4 7.2 2.0
+20240796
+Bernardo Fernandes Pereira
+8.5 4.6 1.9
+20240797
+Heitor Rodrigues Rodrigues
+9.0 0.6 0.8
+20240798
+Laura Martins Fernandes
+7.5 8.5 6.1
+20240799
+Valentina Oliveira Ribeiro
+7.4 6.1 6.2
+20240800
+Felipe Fernandes Carvalho
+0.1 6.4 4.4
+20240801
+Mariana Souza Carvalho
+0.9 0.5 4.6
+20240802
+Beatriz Fernandes Martins
+2.2 4.5 4.8
+20240803
+Valentina Soares Rodrigues
+2.6 7.1 8.2
+20240804
+Rafael Fernandes Almeida
+2.2 9.2 6.2
+20240805
+Laura Oliveira Lopes
+6.7 5.6 1.6
+20240806
+Camila Souza Pereira
+9.6 9.9 2.4
+20240807
+Heitor Ribeiro Lima
+8.8 0.9 6.9
+20240808
+Gabriel Silva Vieira
+7.1 7.0 4.3
+20240809
+Ana Lopes Carvalho
+3.0 0.5 2.7
+20240810
+Helena Costa Rodrigues
+1.5 4.9 1.9
+20240811
+Beatriz Costa Martins
+0.8 4.7 6.7
+20240812
+Camila Rodrigues Rodrigues
+8.4 7.7 0.3
+20240813
+Letícia Silva Pereira
+9.6 6.6 4.6
+20240814
+Laura Ferreira Oliveira
+2.3 2.0 2.1
+20240815
+Sophia Fernandes Souza
+3.4 5.3 1.9
+20240816
+Beatriz Santos Souza
+7.0 0.8 7.0
+20240817
+Julia Souza Ferreira
+4.3 5.8 9.9
+20240818
+Vinícius Barbosa Souza
+0.0 5.1 9.1
+20240819
+Larissa Almeida Ribeiro
+3.6 5.0 5.4
+20240820
+Matheus Almeida Almeida
+2.5 3.3 5.5
+20240821
+Julia Souza Alves
+5.3 1.2 6.9
+20240822
+Matheus Lopes Ribeiro
+9.0 9.8 4.7
+20240823
+Lucas Ribeiro Souza
+5.7 7.2 2.8
+20240824
+Sophia Ribeiro Oliveira
+6.4 3.4 7.2
+20240825
+Julia Pereira Lima
+8.0 6.1 4.7
+20240826
+Camila Silva Vieira
+4.8 1.8 2.2
+20240827
+Lucas Fernandes Almeida
+6.6 0.7 7.5
+20240828
+Camila Martins Rodrigues
+7.9 0.0 2.5
+20240829
+Gabriel Vieira Lopes
+1.2 2.8 0.8
+20240830
+Pedro Gomes Rodrigues
+1.6 4.0 6.1
+20240831
+Alice Santos Pereira
+2.6 9.5 2.0
+20240832
+Camila Lopes Ferreira
+1.4 4.3 5.8
+20240833
+Valentina Oliveira Santos
+6.6 9.4 0.1
+20240834
+Larissa Lopes Santos
+4.0 6.7 7.6
+20240835
+Felipe Ferreira Lima
+9.8 1.8 7.4
+20240836
+Amanda Barbosa Alves
+5.4 3.7 2.8
+20240837
+Valentina Vieira Fernandes
+7.0 0.5 5.7
+20240838
+Bernardo Almeida Lima
+5.6 2.3 2.8
+20240839
+Beatriz Vieira Souza
+7.5 5.3 4.5
+20240840
+Gustavo Ribeiro Lima
+8.9 2.4 2.4
+20240841
+Isabela Lima Barbosa
+6.7 8.9 0.0
+20240842
+Gabriel Ribeiro Ferreira
+8.3 8.2 1.1
+20240843
+Camila Carvalho Soares
+8.4 1.5 1.1
+20240844
+Bernardo Lopes Ribeiro
+3.4 7.9 7.3
+20240845
+Julia Vieira Fernandes
+6.4 5.6 9.5
+20240846
+Felipe Souza Vieira
+0.0 7.1 5.4
+20240847
+Larissa Santos Lopes
+9.5 7.9 1.4
+20240848
+Helena Lima Santos
+9.7 9.8 3.9
+20240849
+Lucas Fernandes Lopes
+2.5 5.0 1.3
+20240850
+Letícia Silva Pereira
+4.0 6.0 6.1
+20240851
+Amanda Ferreira Fernandes
+6.8 1.1 7.8
+20240852
+Julia Santos Costa
+1.8 6.2 0.6
+20240853
+Ana Almeida Oliveira
+3.7 6.7 7.3
+20240854
+Valentina Oliveira Lima
+8.4 9.3 2.9
+20240855
+Gabriel Barbosa Pereira
+4.9 9.2 1.5
+20240856
+Isabela Carvalho Alves
+7.3 5.8 8.0
+20240857
+Bernardo Martins Alves
+5.3 5.2 5.8
+20240858
+Davi Ribeiro Ribeiro
+0.2 5.9 7.6
+20240859
+Amanda Fernandes Lopes
+3.1 9.1 5.8
+20240860
+Felipe Lima Silva
+2.5 7.4 3.7
+20240861
+Gabriel Vieira Silva
+1.7 9.5 2.8
+20240862
+Letícia Soares Oliveira
+9.6 6.5 2.5
+20240863
+Heitor Soares Souza
+1.5 7.3 3.3
+20240864
+Beatriz Silva Fernandes
+2.2 8.0 8.7
+20240865
+Gustavo Fernandes Vieira
+2.2 6.8 1.7
+20240866
+Vinícius Martins Silva
+6.0 5.9 2.1
+20240867
+Mariana Souza Lima
+5.8 5.3 3.8
+20240868
+Laura Oliveira Barbosa
+0.9 4.5 0.2
+20240869
+Sophia Gomes Rodrigues
+9.3 8.8 8.3
+20240870
+Amanda Alves Carvalho
+3.8 1.7 2.6
+20240871
+Ana Barbosa Fernandes
+6.9 2.9 4.1
+20240872
+Alice Costa Costa
+7.0 1.1 5.0
+20240873
+Isabela Lopes Barbosa
+9.4 7.7 5.4
+20240874
+Isabela Ferreira Lima
+9.2 5.3 7.1
+20240875
+Arthur Oliveira Gomes
+6.3 6.2 8.6
+20240876
+Julia Pereira Ferreira
+2.5 3.1 4.8
+20240877
+Vinícius Martins Martins
+6.3 6.9 4.6
+20240878
+Arthur Martins Lopes
+7.6 8.3 4.7
+20240879
+Beatriz Pereira Barbosa
+5.5 3.2 3.9
+20240880
+Sophia Pereira Ferreira
+0.7 0.8 2.1
+20240881
+Camila Pereira Pereira
+2.1 2.7 4.9
+20240882
+Valentina Ferreira Barbosa
+6.5 9.0 1.8
+20240883
+Gustavo Martins Lima
+0.0 1.2 6.4
+20240884
+Letícia Oliveira Almeida
+6.2 0.6 7.2
+20240885
+Felipe Martins Lima
+7.5 1.0 0.1
+20240886
+Valentina Alves Souza
+1.8 4.2 1.8
+20240887
+Sophia Pereira Vieira
+8.8 7.8 3.4
+20240888
+Guilherme Souza Lima
+6.9 4.6 2.0
+20240889
+Rafael Pereira Barbosa
+9.5 4.1 5.8
+20240890
+Guilherme Ribeiro Vieira
+4.4 5.6 3.1
+20240891
+Vitor Silva Souza
+2.8 1.1 5.2
+20240892
+Alice Lopes Ferreira
+9.1 0.4 4.2
+20240893
+Bernardo Pereira Vieira
+3.7 5.8 7.9
+20240894
+Lucas Martins Ferreira
+2.5 8.0 8.8
+20240895
+Alice Martins Rodrigues
+8.2 7.6 6.0
+20240896
+Gabriel Oliveira Martins
+9.7 8.3 4.2
+20240897
+Beatriz Martins Alves
+6.7 2.9 6.1
+20240898
+Julia Oliveira Pereira
+0.8 2.7 5.2
+20240899
+Gustavo Rodrigues Silva
+9.0 9.4 4.1
+20240900
+Guilherme Martins Rodrigues
+9.4 6.5 4.0
+20240901
+Vitor Fernandes Vieira
+9.3 8.2 1.9
+20240902
+Pedro Barbosa Alves
+7.6 7.3 2.6
+20240903
+Arthur Lima Martins
+6.9 2.5 9.7
+20240904
+Guilherme Rodrigues Lima
+1.9 3.6 6.7
+20240905
+Lucas Costa Ribeiro
+4.8 2.7 0.8
+20240906
+Beatriz Gomes Santos
+3.6 2.6 4.1
+20240907
+Amanda Vieira Carvalho
+9.8 7.8 8.3
+20240908
+Mariana Costa Soares
+2.6 5.3 8.1
+20240909
+Heitor Gomes Rodrigues
+1.6 8.2 1.2
+20240910
+Lucas Fernandes Pereira
+2.2 6.8 5.8
+20240911
+Enzo Souza Gomes
+5.1 3.1 2.5
+20240912
+Gustavo Souza Lima
+5.1 2.5 2.1
+20240913
+Mariana Oliveira Almeida
+2.8 4.1 4.1
+20240914
+Bernardo Vieira Oliveira
+0.0 1.5 6.9
+20240915
+Vitor Almeida Carvalho
+1.2 2.0 2.6
+20240916
+Guilherme Santos Santos
+3.6 8.0 9.5
+20240917
+Heitor Rodrigues Gomes
+9.2 2.2 3.9
+20240918
+Guilherme Barbosa Martins
+4.9 5.5 3.6
+20240919
+Pedro Rodrigues Silva
+4.8 0.5 5.8
+20240920
+Isabela Rodrigues Oliveira
+2.0 1.0 6.2
+20240921
+Davi Oliveira Souza
+8.9 8.8 1.1
+20240922
+Heitor Carvalho Soares
+1.4 6.6 2.7
+20240923
+Mariana Soares Soares
+6.6 1.1 7.6
+20240924
+Larissa Soares Santos
+6.2 0.9 7.0
+20240925
+Heitor Vieira Lopes
+1.1 1.8 5.3
+20240926
+Ana Oliveira Vieira
+6.1 7.3 9.4
+20240927
+Larissa Soares Alves
+5.1 9.2 0.3
+20240928
+Julia Carvalho Rodrigues
+7.5 8.6 7.2
+20240929
+Valentina Ribeiro Rodrigues
+0.5 7.7 3.6
+20240930
+Bernardo Almeida Silva
+7.1 5.0 6.0
+20240931
+Bernardo Santos Rodrigues
+7.6 8.5 8.1
+20240932
+Vinícius Soares Lopes
+5.0 2.9 4.1
+20240933
+Gustavo Costa Silva
+1.0 1.5 5.5
+20240934
+Amanda Silva Oliveira
+2.3 9.7 8.6
+20240935
+Isabela Lima Santos
+9.1 4.5 4.8
+20240936
+Julia Rodrigues Pereira
+9.1 4.6 5.3
+20240937
+Ana Santos Santos
+6.1 6.9 3.4
+20240938
+Guilherme Vieira Rodrigues
+8.3 3.3 1.4
+20240939
+Matheus Lopes Barbosa
+0.3 8.4 6.6
+20240940
+Heitor Oliveira Pereira
+2.6 4.9 5.1
+20240941
+Beatriz Almeida Alves
+4.3 7.5 3.5
+20240942
+Alice Alves Martins
+0.9 4.5 3.4
+20240943
+Larissa Almeida Pereira
+3.1 4.2 4.6
+20240944
+Gabriel Barbosa Barbosa
+2.3 2.5 9.4
+20240945
+Heitor Silva Carvalho
+3.0 7.8 5.1
+20240946
+Felipe Vieira Barbosa
+5.9 9.7 1.7
+20240947
+Ana Oliveira Alves
+4.4 7.7 5.8
+20240948
+Amanda Ferreira Lopes
+2.1 1.0 9.9
+20240949
+Larissa Ferreira Ferreira
+8.3 3.5 7.5
+20240950
+Julia Gomes Gomes
+2.3 6.8 2.5
+20240951
+Vinícius Rodrigues Santos
+3.2 5.5 6.7
+20240952
+Maria Lopes Rodrigues
+8.7 5.8 4.3
+20240953
+Vinícius Vieira Vieira
+3.9 2.1 0.3
+20240954
+Letícia Lopes Martins
+9.0 0.1 0.9
+20240955
+Larissa Fernandes Oliveira
+5.6 8.8 5.9
+20240956
+Arthur Rodrigues Souza
+4.8 8.7 3.6
+20240957
+Davi Souza Ribeiro
+1.2 4.1 8.0
+20240958
+Pedro Costa Lima
+7.6 4.2 0.6
+20240959
+Rafael Rodrigues Lima
+1.5 0.2 1.6
+20240960
+Camila Santos Costa
+5.2 4.6 9.8
+20240961
+Camila Martins Pereira
+0.4 1.3 6.0
+20240962
+Felipe Barbosa Silva
+3.5 7.6 4.5
+20240963
+Guilherme Almeida Santos
+8.2 1.4 6.3
+20240964
+Larissa Almeida Alves
+5.9 0.7 9.8
+20240965
+Letícia Oliveira Lopes
+9.7 3.2 6.4
+20240966
+Davi Souza Alves
+2.5 4.0 2.8
+20240967
+Laura Gomes Vieira
+2.7 0.8 5.4
+20240968
+Isabela Gomes Rodrigues
+1.5 5.4 7.7
+20240969
+Letícia Lima Costa
+9.9 0.2 2.6
+20240970
+Heitor Alves Costa
+7.4 9.6 3.3
+20240971
+Sophia Rodrigues Lima
+5.5 5.4 3.3
+20240972
+Beatriz Costa Pereira
+0.3 8.0 4.5
+20240973
+Larissa Lima Soares
+4.9 10.0 6.1
+20240974
+Amanda Vieira Ferreira
+6.6 2.3 5.9
+20240975
+Helena Silva Rodrigues
+9.6 3.5 5.3
+20240976
+Davi Pereira Costa
+1.2 7.0 5.9
+20240977
+Laura Lopes Gomes
+1.9 2.7 5.2
+20240978
+Heitor Ferreira Soares
+9.2 3.5 6.7
+20240979
+Heitor Lima Lopes
+7.5 0.3 0.4
+20240980
+Maria Silva Gomes
+9.7 0.5 8.0
+20240981
+Mariana Souza Soares
+9.8 4.2 0.3
+20240982
+Felipe Vieira Costa
+6.3 1.4 7.8
+20240983
+Alice Ferreira Costa
+1.7 5.1 0.6
+20240984
+Vinícius Fernandes Rodrigues
+4.4 4.4 2.4
+20240985
+Camila Oliveira Pereira
+8.5 1.0 7.3
+20240986
+Letícia Barbosa Ferreira
+8.6 2.0 4.4
+20240987
+Valentina Ribeiro Vieira
+8.5 2.8 8.6
+20240988
+Gustavo Lopes Lopes
+4.7 6.6 9.7
+20240989
+Matheus Ferreira Fernandes
+0.4 7.3 2.6
+20240990
+Beatriz Oliveira Ribeiro
+6.4 4.4 2.3
+20240991
+Lucas Vieira Rodrigues
+4.3 2.6 4.2
+20240992
+Guilherme Oliveira Silva
+5.1 5.3 2.3
+20240993
+Alice Oliveira Ribeiro
+0.3 7.1 6.7
+20240994
+Valentina Barbosa Barbosa
+1.1 6.3 2.1
+20240995
+Sophia Silva Lopes
+0.9 9.3 4.4
+20240996
+Julia Barbosa Soares
+0.4 9.3 4.9
+20240997
+Julia Silva Ribeiro
+0.2 5.5 9.7
+20240998
+Gabriel Ribeiro Barbosa
+9.2 9.2 7.8
+20240999
+Maria Fernandes Rodrigues
+4.5 6.9 0.6
+20241000
+Heitor Silva Costa
+9.9 4.9 5.4
